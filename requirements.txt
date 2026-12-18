@@ -1,0 +1,13 @@
+# Direct application dependencies. Let pip resolve compatible transitive versions.
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-google-genai
+langchain-openai
+faiss-cpu
+pypdf
+docx2txt
+pymupdf
+pdfplumber
+pinecone

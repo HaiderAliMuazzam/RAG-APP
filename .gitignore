@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Uploaded documents and temporary uploads
+temp_*
+uploads/
+
+# Local vector indexes and editor files
+faiss_index/
+.vscode/
